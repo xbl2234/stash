@@ -1,0 +1,7 @@
+requests>=2.31
+PyYAML>=6.0
+pytest>=7.4
+
+# Optional -- only needed for LIVE order placement (not required for
+# backtesting or paper trading). See polybot/execution/clob_client.py.
+# py-clob-client>=0.20

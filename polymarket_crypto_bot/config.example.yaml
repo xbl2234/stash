@@ -1,0 +1,13 @@
+underlying_symbol: BTCUSDT
+window_seconds: 300
+poll_seconds: 5
+min_edge: 0.03
+kelly_multiplier: 0.25
+max_fraction_per_trade: 0.05
+vol_halflife_seconds: 300
+
+risk_limits:
+  max_position_per_market: 25
+  max_open_positions: 3
+  max_daily_loss: 75
+  min_edge: 0.03
